@@ -14,11 +14,11 @@
 | updated_at      | datetime  | not null                  |
 | funds           | float     | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* `index on username, unique: true`
+* `index on email, unique: true`
+* `index on session_token, unique: true`
 
-# Stocks
+# `Stocks`
 ## ### 
 | column name        | data type | details                   |
 |--------------------|-----------|---------------------------|
@@ -42,9 +42,9 @@
 | five_year_record   | hash      | not null                  |
 |                    |           |                           |
 
-* index on id, unique: true
-* index on ticker_symbol, unique: true
-* index on name, unique: true
+* `index on id, unique: true`
+* `index on ticker_symbol, unique: true`
+* `index on name, unique: true`
 
 # Watch list 
 
@@ -55,7 +55,7 @@
 | user_id      | integer   | not null, foreign key |
 
 
-index on id, unique: true
+* `index on id, unique: true`
 
 # `Transaction`
 
@@ -69,4 +69,4 @@ index on id, unique: true
 | shares_sell_price | float     | not null              |
 
 
-index on id, unique: true
+* `index on id, unique: true`
