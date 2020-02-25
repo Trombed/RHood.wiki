@@ -53,6 +53,18 @@
 | id           | integer   | not null, primary key |
 | stock_id     | integer   | not null, foreign key |
 | user_id      | integer   | not null, foreign key |
-| shares_owned | integer   | not null              |
+
+
+index on id, unique: true
+
+# Transaction 
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null, foreign key |
+| stock_id      | integer   | not null, foreign key |
+| shares_bought | integer   | not null              |
+| shares_price  | float     | not null              |
 
 index on id, unique: true
