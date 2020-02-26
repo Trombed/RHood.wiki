@@ -67,7 +67,8 @@
 
   errors: {
 
-    login: ["Incorrect username/password combination"]
+    login: ["Incorrect username/password combination"],
+    stockBuy: ["Insufficient funds to purchase order"]
 
   },
 
