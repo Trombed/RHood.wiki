@@ -2,6 +2,6 @@ Welcome to the RHood wiki!
 
 RHood Design Documents
 
-## [Schema](schema)
+# [Schema](schema)
 
-## [Sample State](samplestate)
+# [Sample State](samplestate)
