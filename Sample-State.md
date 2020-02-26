@@ -1,6 +1,9 @@
 {
+
   entities: {
+
     stocks: {
+
       1: {
         id: 1,
         name: 'Apple'
@@ -57,11 +60,14 @@
       }
     }
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"]
   },
+
   session: { currentUserId: 25 }
 }
