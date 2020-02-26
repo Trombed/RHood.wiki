@@ -4,4 +4,4 @@ RHood Design Documents
 
 ## [Schema](schema)
 
-## [Sample State](sample state)
+## [Sample State](Sample State)
