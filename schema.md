@@ -59,14 +59,16 @@
 
 # `Transaction`
 
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| id                | integer   | not null, primary key |
-| user_id           | integer   | not null, foreign key |
-| stock_id          | integer   | not null, foreign key |
-| shares_bought     | integer   | not null              |
-| shares_buy_price  | float     | not null              |
-| shares_sell_price | float     | not null              |
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| id                | integer   | not null, primary key     |
+| user_id           | integer   | not null, foreign key .   |
+| stock_id          | integer   | not null, foreign key     |
+| shares_bought     | integer   | not null                  |
+| shares_buy_price  | float     | not null                  |
+| shares_sell_price | float     | not null                  |
+| shares_sell_price | float     | not null                  |
+| is_complete?      | boolean   | not null, default: false  |
 
 
 * `index on id, unique: true`
