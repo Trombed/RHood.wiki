@@ -1,7 +1,18 @@
 Welcome to the RHood wiki!
 
-RHood Design Documents
+#RHood Live
+***
 
-[Schema](schema)
+## RHood Design Documents
 
-[Sample State](samplestate)
+***
+
+## [MVP List](MVP List)
+
+## [Schema](schema)
+
+## [Sample State](samplestate)
+
+## [Frontend Routes](frontend routes)
+
+## [Backend Routes](backend routes)
