@@ -7,12 +7,12 @@ Welcome to the RHood wiki!
 
 ***
 
-## [MVP List](MVP List)
+## [MVP List](MVPlist)
 
 ## [Schema](schema)
 
 ## [Sample State](samplestate)
 
-## [Frontend Routes](frontend routes)
+## [Frontend Routes](frontendroutes)
 
-## [Backend Routes](backend routes)
+## [Backend Routes](backendroutes)
