@@ -1,15 +1,19 @@
 Backend Routes 
 ***
 
-Users
+`Users`
+
 POST /api/users - Sign Up
 
-Stocks
+`Stocks`
+
 GET /api/stocks/:stock_id - Company and stock details page
 
-Transactions
+`Transactions`
+
 GET /api/transactions/user_id - Retrieve user's transaction history
 POST /api/transactions/user_id - Create (BUY and SELL) transactions
 
-Watch List
+`Watch List`
+
 GET /api/watchlists/user_id - Retrive user's stocks watch list
