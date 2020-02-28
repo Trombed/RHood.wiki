@@ -7,7 +7,7 @@ Welcome to the RHood wiki!
 
 ***
 
-## [MVP List](MVPlist)
+[MVP List](MVPlist)
 
 ## [Schema](schema)
 
