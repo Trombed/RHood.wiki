@@ -1,27 +1,25 @@
-Root
-    App
-    *  NavBar
-    *  (main component goes here)
-    *  WatchList
-    *  Footer
+The following routes, will be rendered when user is not logged in
 
+
+* Splash
+  * `/login`
+    * SessionForm
+  * `/signup`
+    * NewUserForm
+
+The following routes, defined in App will be rendered when the user is logged in.
 * `/`
-  * Splash
-* `/login`
-  * SessionForm
-* `/signup`
-  * NewUserForm
-
-The following routes, defined in App, will render components under the NavBar, and to the left of WatchList.
-* `/portfolio`
-  * Portfolio
-* `/watchlist`
-  * WatchList
-
-* `/stock/:stockId`
-  * StockShow
-* `/user/:userId
-  * Profile
+Home
+  * `/NavBar`
+    * Navbar
+  * `/portfolio`
+    * Portfolio
+  * `/watchlist`
+    * WatchList
+  * `/stock/:stockId`
+    * StockShow
+  * `/user/:userId`
+    * Profile
 
 
 
