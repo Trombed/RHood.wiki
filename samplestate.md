@@ -26,11 +26,6 @@
         username: "eric_h",
         email: "eric_h@hotmail.com 
       },
-      25: {
-        id: 25,
-        username: "robinh",
-        email: "robinh123@yahoo.com
-      }
     },
     transactions: {
       10: {
@@ -52,11 +47,11 @@
     },
     watchList: {
       10: {
-        userId: 11,
+        userId: 1,
         stockId: 1,
       },
       1000: {
-        userId: 501,
+        userId: 1,
         stockId: 20,
       }
     }
@@ -73,7 +68,7 @@
 
   },
 
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 
 }
 ```
