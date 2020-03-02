@@ -37,7 +37,8 @@
 | stock_id     | integer   | not null, foreign key |
 | user_id      | integer   | not null, foreign key |
 
-
+* `stock_id references Stocks`
+* `user_id references Users`
 * `index on id, unique: true`
 
 ### `Transaction`
@@ -52,4 +53,6 @@
 | shares_sell_price | float     |                           |
 | is_complete       | boolean   | not null, default: false  |
 
+* `stock_id references Stocks`
+* `user_id references Users`
 * `index on id, unique: true`
