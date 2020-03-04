@@ -22,12 +22,11 @@
 | column name        | data type | details                   |
 |--------------------|-----------|---------------------------|
 | id                 | integer   | not null, primary key     |
-| ticker_symbol      | string    | not null, indexed, unique |
-| name               | string    | not null, indexed, unique |
+| ticker_symbol      | string    | not null                  |
+| name               | string    | not null                  |
 
 * `index on id, unique: true`
-* `index on ticker_symbol, unique: true`
-* `index on name, unique: true`
+
 
 ###  `Watch list` 
 
