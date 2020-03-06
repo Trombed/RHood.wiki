@@ -3,10 +3,10 @@ Welcome to the RHood wiki!
 
 ***
 
-## RHood Design Documents
+# RHood Design Documents
 
 ***
-#RHood Live
+# [RHood Live](https://rhood.herokuapp.com/)
 
 + [MVP List](MVPlist)
 + [Schema](schema)
